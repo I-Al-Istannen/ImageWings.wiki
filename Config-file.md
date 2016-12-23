@@ -2,10 +2,10 @@
 In the config file you can set some basic options.
 
 **Index:**  
-1. [Language]()  
-2. [Wing Display]()  
-3. [Equip]()  
-4. [Permissions]]()  
+1. [Language](https://github.com/I-Al-Istannen/ImageWings/wiki/Config-file#language)  
+2. [Wing Display](https://github.com/I-Al-Istannen/ImageWings/wiki/Config-file#wing-display)  
+3. [Equip](https://github.com/I-Al-Istannen/ImageWings/wiki/Config-file#equip)  
+4. [Permissions](https://github.com/I-Al-Istannen/ImageWings/wiki/Config-file#permissions)  
 
 ### Language
 Here you can set the language of the plugin. There are no translations currently, but you can create your own.  
