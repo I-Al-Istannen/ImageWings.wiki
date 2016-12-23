@@ -1,6 +1,13 @@
 # The WingMeta file
 
-## First section
+**Index:**  
+1. [General section](https://github.com/I-Al-Istannen/ImageWings/wiki/Wing-meta-file#general-section)  
+2. [Parser section](https://github.com/I-Al-Istannen/ImageWings/wiki/Wing-meta-file#parser-section)  
+3. [Colour mapper](https://github.com/I-Al-Istannen/ImageWings/wiki/Wing-meta-file#colour-mapper)  
+3.1. [Particle section](https://github.com/I-Al-Istannen/ImageWings/wiki/Wing-meta-file#particle-section)  
+
+
+## General section
 Some general information about the wing
 
 ### `image_path`
