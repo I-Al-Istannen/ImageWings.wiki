@@ -3,9 +3,9 @@
 **Index:**  
 1. [Help](https://github.com/I-Al-Istannen/ImageWings/wiki/Commands#help)  
 2. [Edit](https://github.com/I-Al-Istannen/ImageWings/wiki/Commands#edit)  
-3. [Equip]()  
-4. [Generate Template]()  
-5. [Reload]()  
+3. [Equip](https://github.com/I-Al-Istannen/ImageWings/wiki/Commands#equip)  
+4. [Generate Template](https://github.com/I-Al-Istannen/ImageWings/wiki/Commands#generate-template)  
+5. [Reload](https://github.com/I-Al-Istannen/ImageWings/wiki/Commands#reload)  
 
 <br>
 ## Help
