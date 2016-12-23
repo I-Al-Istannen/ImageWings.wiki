@@ -85,3 +85,8 @@ The particle names can be found [here](https://hub.spigotmc.org/javadocs/bukkit/
   - *They take `as <MATERIAL>:<DURABILITY>` as extra arguments*
   - *Example:*  
 `2,2,2 to 2,2,2 is BLOCK_CRACK as OBSIDIAN:0"` for a obsidian block crack particles
+- *Item crack*
+  - `ITEM_CRACK`
+  - *They take `as <MATERIAL>:<DURABILITY>` as extra arguments*
+  - *Example:*  
+`2,2,2 to 2,2,2 is ITEM_CRACK as OBSIDIAN:0"` for a obsidian item crack particles
